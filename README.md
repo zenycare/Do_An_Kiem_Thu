@@ -16,22 +16,22 @@ Backend is built with Spring Boot and exposes REST APIs for an online course sel
 ### Main Backend Modules
 
 - Authentication and authorization
-	- User register/login APIs
-	- JWT token generation and validation
-	- Role model for Admin and Student flows
+  - User register/login APIs
+  - JWT token generation and validation
+  - Role model for Admin and Student flows
 - Course domain
-	- Category management
-	- Course management
-	- Lesson management and ordered lesson retrieval
+  - Category management
+  - Course management
+  - Lesson management and ordered lesson retrieval
 - Learning lifecycle
-	- Enrollment management per user/course
-	- Lesson progress persistence (watched percentage, completion state, last watched time)
+  - Enrollment management per user/course
+  - Lesson progress persistence (watched percentage, completion state, last watched time)
 - Commerce and payment
-	- Order and order-detail management
-	- MoMo payment create/callback/IPN handling
+  - Order and order-detail management
+  - MoMo payment create/callback/IPN handling
 - Administration support
-	- User, role, permission, and role-permission modules
-	- Dashboard-oriented aggregate/count APIs for admin pages
+  - User, role, permission, and role-permission modules
+  - Dashboard-oriented aggregate/count APIs for admin pages
 
 ### Architecture Overview
 
@@ -42,15 +42,15 @@ Backend is built with Spring Boot and exposes REST APIs for an online course sel
 
 ### API Scope (Representative)
 
-- /api/auth/*
-- /api/categories/*
-- /api/courses/*
-- /api/lessons/*
-- /api/enrollments/*
-- /api/lesson-progress/*
-- /api/orders/*
-- /api/order-details/*
-- /api/payment/momo/*
+- /api/auth/\*
+- /api/categories/\*
+- /api/courses/\*
+- /api/lessons/\*
+- /api/enrollments/\*
+- /api/lesson-progress/\*
+- /api/orders/\*
+- /api/order-details/\*
+- /api/payment/momo/\*
 
 ### Portfolio/CV Summary (Suggested)
 
